@@ -1,10 +1,4 @@
-Alright, let’s write a **clean, professional README** that actually explains what you built, without pretending it’s a trillion-user startup. This is the kind of README that evaluators, interviewers, and teammates appreciate.
 
-You can copy-paste this directly into a `README.md` file.
-
----
-
-```md
 # Order Management REST API (Node.js + Express)
 
 A simple RESTful API built using **Node.js**, **Express**, and **MySQL** that manages **items**, **customers**, and **orders**, including basic business logic such as inventory updates and customer priority handling.
